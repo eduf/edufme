@@ -24,7 +24,7 @@ Mala sobe, corpo desce e avisto uma fila de praticantes se formando em torno de 
 
 Dezenas de pessoas se viravam para caber no espaço. Ao fundo, lá estava ela, Vajravarahi, em pessoa.
 
-Impossível parar de olhar para ela. Curvada, vestida de um jeito majestoso, mas simples. Ela nos olhou intensamente e disparou a chorar. Pausou por alguns segundos, passou as mãos no rosto, mirou a audiência e caiu nos prantos novamente. Eram lágrimas abundantes e sem qualquer timidez. Isso continuou por meia hora, provavelmente.
+Impossível parar de olhar. Curvada, vestida de um jeito majestoso, mas simples. Ela nos olhou intensamente e disparou a chorar. Pausou por alguns segundos, passou as mãos no rosto, mirou a audiência e caiu nos prantos novamente. Eram lágrimas abundantes e sem qualquer timidez. Isso continuou por meia hora, provavelmente.
 
 De repente, fim. Hora de sair. Ok, essa era nossa conexão com ela nessa viagem. Sem entrevistas, sem ensinamentos formais, sem contato direto.
 
@@ -32,9 +32,9 @@ De repente, fim. Hora de sair. Ok, essa era nossa conexão com ela nessa viagem.
 
 Dias depois, fui ao templo principal do Tromge para participar de uma cerimônia mais elaborada. Sentei-me num dos bancos ao fundo, tentando me esconder, para evitar gafes.
 
-Segui ouvindo o tambor do _gonla_ ao fundo e admirando a capacidade da engenharia tibetana: não havia uma só viga reta ou nivelada. Para a mente "ocidental", tudo ali parecia torto e frágil. Mas funcionava perfeitamente. Brutalismo, vajra.
+Segui ouvindo o tambor do _gonla_ ao fundo e admirando a capacidade da engenharia tibetana: não havia uma só viga reta ou nivelada. Para a mente "ocidental", tudo ali parecia torto e frágil. Mas funcionava perfeitamente. Brutalismo vajra.
 
-Então, começa uma agitação ao meu lado. Monges correndo, trazendo brocados, blocos de madeira e ornamentos. Imaginei que algum jovem _tulku_, professor em treinamento, fosse aparecer. Cogitei fugir para um local ainda mais discreto.
+Então, começa uma agitação ao lado. Monges correndo, trazendo brocados, blocos de madeira e ornamentos. Imaginei que algum jovem _tulku_, professor em treinamento, fosse aparecer. Cogitei fugir para um local ainda mais discreto.
 
 Antes que eu pudesse reagir, sinto a chegada de uma figura energética, de passos confiantes e pesados. Viro-me para identificá-la. Antes que eu pudesse saltar e reagir respeitosamente, ela já estava sentada ao meu lado: Khadro Trinley Wangmo.
 
@@ -48,7 +48,7 @@ Eu não tinha os textos à mão, mas é uma liturgia que já memorizei faz um te
 
 Lá pelo meio do ritual, a síndrome de impostor voltou forte: ali estava Eduardo, tentando mostrar para Vajravarahi que sabia recitar em tibetano. O que eu queria? *Like and subscribe*? Que ela virasse, desse uma piscadela e fizesse um sinal de joinha?
 
-Porém, Khadro Trinley Wangmo apenas continuou impassível, emitindo suas bênçãos concêntricas. Não precisou dizer nada. Só a presença dela me fez (ao mesmo tempo) notar minhas falhas e a própria capacidade de percebê-las.
+Porém, Khadro Trinley Wangmo continuou impassível, emitindo suas bênçãos concêntricas. Não precisou dizer nada. Só a presença dela me fez (ao mesmo tempo) notar minhas falhas e a própria capacidade de percebê-las.
 
 Não consegui falar pessoalmente com ela depois disso. Mas a interação continua até agora. Como queremos demonstrar.
 
