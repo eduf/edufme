@@ -11,12 +11,12 @@
     Versão fixada + SRI (integrity) por segurança: o browser recusa o script
     se um único byte mudar. Para ATUALIZAR o Sveltia CMS, troque a versão na URL
     E o hash integrity JUNTOS — senão o admin para de carregar. Gerar novo hash:
-      V=0.164.2
+      V=5.15.1
       curl -sL "https://unpkg.com/@sveltia/cms@$V/dist/sveltia-cms.js" | openssl dgst -sha384 -binary | openssl base64 -A
   -->
   <script
-    src="https://unpkg.com/@sveltia/cms@0.164.2/dist/sveltia-cms.js"
-    integrity="sha384-8jh4ZuqWt5C7gHKiGgd+Ywoy7eALhOiKhUKx/m6KhUXgomY4Jx6Wf+j++aBPeOhf"
+    src="https://unpkg.com/@sveltia/cms@5.15.1/dist/sveltia-cms.js"
+    integrity="sha384-zHdRiX50P323YLcT287LiZr4TOymxiW2qmlgDknXor8+b/69HSDp9E7aTVXij939"
     crossorigin="anonymous"></script>
 </body>
 </html>
