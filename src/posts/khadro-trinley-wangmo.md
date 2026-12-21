@@ -1,7 +1,7 @@
 ---
 type: post
 title: "Lágrimas e performances"
-date: "2026-21-12"
+date: "2026-12-21"
 tags: 
   - "budismo"
   - "professores"
