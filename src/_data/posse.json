@@ -122,5 +122,13 @@
     "blueskyCid": "bafyreiaiuo4jm3jxyah7stq6tj73qz34pjww7a4s4x7r5h53ma5qdoggqe",
     "blueskyUrl": "https://bsky.app/profile/edufme.bsky.social/post/3mujuwrajex2u",
     "publishedAt": "2026-09-02T11:56:24.033Z"
+  },
+  "/lagrimas-e-performances/": {
+    "mastodonId": "117824890024338181",
+    "mastodonUrl": "https://mastodon.social/@textosobretela/117824890024338181",
+    "blueskyUri": "at://did:plc:agj72tr6lnmbhivq77p3knz2/app.bsky.feed.post/3n56sgpd5pv2f",
+    "blueskyCid": "bafyreiei7pyrdfdtfoymnah2az76hyy7k7kr2vjiwjgtcevlk26jrxpocm",
+    "blueskyUrl": "https://bsky.app/profile/edufme.bsky.social/post/3n56sgpd5pv2f",
+    "publishedAt": "2026-12-21T14:59:05.641Z"
   }
 }
