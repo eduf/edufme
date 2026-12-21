@@ -25,7 +25,7 @@ Configurações no dashboard do Cloudflare Pages:
 |---|---|
 | Build command | `npm run build` |
 | Build output directory | `_site` |
-| Node version | `20` |
+| Node version | `22` (ver `.nvmrc`) |
 
 ## Post-types
 
